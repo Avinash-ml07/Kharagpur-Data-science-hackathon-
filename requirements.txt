@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+# openai  <-- Removing OpenAI requirement since we are switching
+google-generativeai
+python-dotenv
+pandas
+requests
+tqdm
